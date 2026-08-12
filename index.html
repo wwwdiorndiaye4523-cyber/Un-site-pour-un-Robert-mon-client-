@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor Éclat</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark">
+
+    <!-- 1. Barre de notification supérieure -->
+    <div class="bg-gradient text-white text-center py-2 small fw-bold shadow-sm" style="background-color: #6f42c1;">
+    Le look dont tout le monde parle est ici (stock ultra-limité) ⚡
+    <a href="#" class="text-white text-decoration-underline ms-1">Craquer maintenant⁠⁠&gt;⁠⁠ </a>
+</div>
+
+    <!-- 2. En-tête / Navbar principale -->
+    <header class="bg-transparent text-white py-3">
+        <div class="container-fluid d-flex justify-content-between align-items-center px-3">
+            
+            <!-- Gauche : Menu Hamburger + Icône Recherche -->
+            <div class="d-flex align-items-center gap-3">
+                <button class="btn text-white p-0 border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuOffcanvas" aria-label="Menu">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+                
+                
+     <a href="recherche.html" class="text-white text-decoration-none">
+    <i class="bi bi-search"></i>
+   </a>
+   
+   <a href="#">
+       
+    <span class="badge bg-primary text-white fs-6 px-2 py-1">N E</span> 
+    
+    <span style="letter-spacing: 1px">Noor Éclat</span>
+</a>
+  </div>
+            <!-- Droite : Profil + Panier -->
+            <a href="panier.html" class="text-white text-decoration-none">
+    <i class="bi bi-cart"></i>
+</a>
+
+          
+               <a href="inscription.html" class="text-white text-decoration-none">
+    <i class="bi bi-person"></i>
+</a>
+
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- 1. Ton menu de navigation en premier -->
+<nav class="py-2 overflow-x-auto">
+    <div class="container-fluid d-flex gap-4 px-3 text-nowrap justify-content-center">
+        <a href="#" class="text-white text-decoration-none fw-semibold opacity-75">Femme</a>
+        <a href="#" class="text-white text-decoration-none fw-semibold opacity-75">Enfant</a>
+        <a href="#" class="text-white text-decoration-none fw-semibold opacity-75">Accessoire</a>
+        <a href="#" class="text-white text-decoration-none fw-semibold opacity-75">Tissane</a>
+    </div>
+</nav>
+
+<!-- 2. Ta vidéo placée juste en dessous -->
+<div class="video-container">
+    <video controls loop playsinline width="100%">
+        <source src="video.mov" type="video/quicktime">
+        Votre navigateur ne supporte pas la lecture de vidéos.
+    </video>
+</div>
+
+   
+
+
+
+    <!-- 4. Menu Offcanvas (Glissant pour le mobile) -->
+    <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="menuOffcanvas" aria-labelledby="menuOffcanvasLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="menuOffcanvasLabel">Menu</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fermer"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav fs-5">
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Femme</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Enfant</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Fille</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Garçon</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Bébé</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Accessoire
+                Femme</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Accessoire Enfants</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Huile</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Confiture</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Produit de Béaute</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Gellule et Grain</a></li>
+                <li class="nav-item mb-2"><a class="nav-link text-white" href="#">Tissane</a></li>
+            </ul>
+        </div>
+    </div>
+    </main>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
